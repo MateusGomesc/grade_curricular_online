@@ -1,0 +1,751 @@
+[
+    {
+        "titulo": "1° Período",
+        "materias": [
+            {
+                "id": 1,
+                "titulo": "Anatomia Humana",
+                "codigo": "ICBIM39204",
+                "teorica": 45,
+                "pratica": 60,
+                "total": 105,
+                "status": "Pendente",
+                "preRequisito": []
+            },
+            {
+                "id": 2,
+                "titulo": "Ética e Bioética Profissional",
+                "codigo": "FAMED32101",
+                "teorica": 45,
+                "pratica": 0,
+                "total": 45,
+                "status": "Pendente",
+                "preRequisito": []
+            },
+            {
+                "id": 3,
+                "titulo": "Enfermagem, Sociedade e Universidade",
+                "codigo": "FAMED32102",
+                "teorica": 30,
+                "pratica": 0,
+                "total": 30,
+                "status": "Pendente",
+                "preRequisito": []
+            },
+            {
+                "id": 4,
+                "titulo": "Histologia, Embriologia e Citologia",
+                "codigo": "ICBIM31102",
+                "teorica": 30,
+                "pratica": 60,
+                "total": 90,
+                "status": "Pendente",
+                "preRequisito": []
+            },
+            {
+                "id": 5,
+                "titulo": "História da Educação",
+                "codigo": "FACED30003",
+                "teorica": 60,
+                "pratica": 0,
+                "total": 60,
+                "status": "Pendente",
+                "preRequisito": []
+            },
+            {
+                "id": 6,
+                "titulo": "Organização de Estudos Acadêmicos",
+                "codigo": "FAMED32103",
+                "teorica": 15,
+                "pratica": 15,
+                "total": 30,
+                "status": "Pendente",
+                "preRequisito": []
+            },
+            {
+                "id": 7,
+                "titulo": "Psicologia aplicada à saúde",
+                "codigo": "IPUFU39102",
+                "teorica": 30,
+                "pratica": 0,
+                "total": 30,
+                "status": "Pendente",
+                "preRequisito": []
+            },
+            {
+                "id": 8,
+                "titulo": "PROINTER I",
+                "codigo": "FAMED32104",
+                "teorica": 15,
+                "pratica": 30,
+                "total": 45,
+                "status": "Pendente",
+                "preRequisito": []
+            },
+            {
+                "id": 9,
+                "titulo": "Saúde Coletiva I",
+                "codigo": "FAMED32100",
+                "teorica": 30,
+                "pratica": 0,
+                "total": 30,
+                "status": "Pendente",
+                "preRequisito": []
+            },
+            {
+                "id": 10,
+                "titulo": "Sociologia",
+                "codigo": "INCIS39100",
+                "teorica": 30,
+                "pratica": 0,
+                "total": 30,
+                "status": "Pendente",
+                "preRequisito": []
+            }
+        ]
+    },
+    {
+        "titulo": "2° Período",
+        "materias": [
+            {
+                "id": 11,
+                "titulo": "Bioestatística",
+                "codigo": "FAMAT39201",
+                "teorica": 45,
+                "pratica": 0,
+                "total": 45,
+                "status": "Pendente",
+                "preRequisito": []
+            },
+            {
+                "id": 12,
+                "titulo": "Bioquímica",
+                "codigo": "INGEB30302",
+                "teorica": 45,
+                "pratica": 15,
+                "total": 60,
+                "status": "Pendente",
+                "preRequisito": []
+            },
+            {
+                "id": 13,
+                "titulo": "Dinâmica das Relações Interpessoais",
+                "codigo": "FAMED32203",
+                "teorica": 15,
+                "pratica": 15,
+                "total": 30,
+                "status": "Pendente",
+                "preRequisito": []
+            },
+            {
+                "id": 14,
+                "titulo": "Fisiologia",
+                "codigo": "ICBIM39503",
+                "teorica": 60,
+                "pratica": 30,
+                "total": 90,
+                "status": "Pendente",
+                "preRequisito": [
+                    1,
+                    4
+                ]
+            },
+            {
+                "id": 15,
+                "titulo": "Instrumentos Básicos de Enfermagem",
+                "codigo": "FAMED32201",
+                "teorica": 15,
+                "pratica": 15,
+                "total": 30,
+                "status": "Pendente",
+                "preRequisito": []
+            },
+            {
+                "id": 16,
+                "titulo": "Microbiologia",
+                "codigo": "ICBIM39205",
+                "teorica": 60,
+                "pratica": 30,
+                "total": 90,
+                "status": "Pendente",
+                "preRequisito": [
+                    4
+                ]
+            },
+            {
+                "id": 17,
+                "titulo": "Política e Gestão da Educação",
+                "codigo": "FACED39601",
+                "teorica": 60,
+                "pratica": 0,
+                "total": 60,
+                "status": "Pendente",
+                "preRequisito": []
+            },
+            {
+                "id": 18,
+                "titulo": "PROINTER II",
+                "codigo": "FAMED32204",
+                "teorica": 15,
+                "pratica": 30,
+                "total": 45,
+                "status": "Pendente",
+                "preRequisito": [
+                    8
+                ]
+            },
+            {
+                "id": 19,
+                "titulo": "Saúde Coletiva II",
+                "codigo": "FAMED32202",
+                "teorica": 30,
+                "pratica": 0,
+                "total": 30,
+                "status": "Pendente",
+                "preRequisito": [
+                    9
+                ]
+            }
+        ]
+
+    },
+    {
+        "titulo": "3° Período",
+        "materias": [
+            {
+                "id": 20,
+                "titulo": "Didática Geral",
+                "codigo": "FACED31501",
+                "teorica": 60,
+                "pratica": 0,
+                "total": 60,
+                "status": "Pendente",
+                "preRequisito": [
+                    12,
+                    14
+                ]
+            },
+            {
+                "id": 21,
+                "titulo": "Genética e Evolução",
+                "codigo": "INGEB39303",
+                "teorica": 30,
+                "pratica": 15,
+                "total": 45,
+                "status": "Pendente",
+                "preRequisito": [
+                ]
+            },
+            {
+                "id": 22,
+                "titulo": "Parasitologia",
+                "codigo": "ICBIM39307",
+                "teorica": 30,
+                "pratica": 15,
+                "total": 45,
+                "status": "Pendente",
+                "preRequisito": [
+                    12,
+                    14
+                ]
+            },
+            {
+                "id": 23,
+                "titulo": "Patologia",
+                "codigo": "FAMED32301",
+                "teorica": 30,
+                "pratica": 15,
+                "total": 45,
+                "status": "Pendente",
+                "preRequisito": [
+                    14
+                ]
+            },
+            {
+                "id": 24,
+                "titulo": "PROINTER III",
+                "codigo": "FAMED32304",
+                "teorica": 15,
+                "pratica": 30,
+                "total": 45,
+                "status": "Pendente",
+                "preRequisito": [
+                    18
+                ]
+            },
+            {
+                "id": 25,
+                "titulo": "Psicologia da Educação",
+                "codigo": "IPUFU31103",
+                "teorica": 60,
+                "pratica": 0,
+                "total": 60,
+                "status": "Pendente",
+                "preRequisito": []
+            },
+            {
+                "id": 26,
+                "titulo": "Saúde Coletiva III",
+                "codigo": "FAMED32303",
+                "teorica": 60,
+                "pratica": 0,
+                "total": 60,
+                "status": "Pendente",
+                "preRequisito": [
+                    19
+                ]
+            },
+            {
+                "id": 27,
+                "titulo": "Sistematização da Assistência de Enfermagem",
+                "codigo": "FAMED32302",
+                "teorica": 45,
+                "pratica": 45,
+                "total": 90,
+                "status": "Pendente",
+                "preRequisito": [
+                    15
+                ]
+            }
+        ]
+    },
+    {
+        "titulo": "4° Período",
+        "materias": [
+            {
+                "id": 28,
+                "titulo": "Farmacologia",
+                "codigo": "ICBIM39406",
+                "teorica": 75,
+                "pratica": 0,
+                "total": 75,
+                "status": "Pendente",
+                "preRequisito": [
+                    12,
+                    14
+                ]
+            },
+            {
+                "id": 29,
+                "titulo": "Fundamentos de Enfermagem",
+                "codigo": "FAMED32402",
+                "teorica": 30,
+                "pratica": 135,
+                "total": 165,
+                "status": "Pendente",
+                "preRequisito": [
+                    16, 27
+                ]
+            },
+            {
+                "id": 30,
+                "titulo": "Imunologia",
+                "codigo": "ICBIM39405",
+                "teorica": 60,
+                "pratica": 0,
+                "total": 60,
+                "status": "Pendente",
+                "preRequisito": [
+                    12,
+                    14
+                ]
+            },
+            {
+                "id": 31,
+                "titulo": "PROINTER IV",
+                "codigo": "FAMED32404",
+                "teorica": 15,
+                "pratica": 30,
+                "total": 45,
+                "status": "Pendente",
+                "preRequisito": [
+                    24
+                ]
+            },
+            {
+                "id": 32,
+                "titulo": "Saúde da Família",
+                "codigo": "FAMED31405",
+                "teorica": 30,
+                "pratica": 0,
+                "total": 30,
+                "status": "Pendente",
+                "preRequisito": []
+            },
+            {
+                "id": 33,
+                "titulo": "Saúde Coletiva IV",
+                "codigo": "FAMED32403",
+                "teorica": 30,
+                "pratica": 30,
+                "total": 60,
+                "status": "Pendente",
+                "preRequisito": [
+                    26
+                ]
+            }
+        ]
+    },
+    {
+        "titulo": "5° Período",
+        "materias": [
+            {
+                "id": 34,
+                "titulo": "Bases Teóricas de Enfermagem Cirúrgica",
+                "codigo": "FAMED32502",
+                "teorica": 30,
+                "pratica": 15,
+                "total": 45,
+                "status": "Pendente",
+                "preRequisito": [
+                    29
+                ]
+            },
+            {
+                "id": 35,
+                "titulo": "Língua Brasileira De Sinais - LIBRAS I",
+                "codigo": "LIBRAS01",
+                "teorica": 30,
+                "pratica": 30,
+                "total": 60,
+                "status": "Pendente",
+                "preRequisito": [
+                    29
+                ]
+            },
+            {
+                "id": 36,
+                "titulo": "Metodologia do Ensino de Enfermagem",
+                "codigo": "FAMED32508",
+                "teorica": 60,
+                "pratica": 0,
+                "total": 60,
+                "status": "Pendente",
+                "preRequisito": []
+            },
+            {
+                "id": 37,
+                "titulo": "Nutrição e Dietoterapia",
+                "codigo": "FAMED32501",
+                "teorica": 30,
+                "pratica": 0,
+                "total": 30,
+                "status": "Pendente",
+                "preRequisito": []
+            },
+            {
+                "id": 38,
+                "titulo": "Saúde do Adulto",
+                "codigo": "FAMED32504",
+                "teorica": 30,
+                "pratica": 30,
+                "total": 60,
+                "status": "Pendente",
+                "preRequisito": [
+                    29
+                ]
+            },
+            {
+                "id": 39,
+                "titulo": "Saúde do Idoso",
+                "codigo": "FAMED32505",
+                "teorica": 30,
+                "pratica": 30,
+                "total": 60,
+                "status": "Pendente",
+                "preRequisito": [
+                    29
+                ]
+            },
+            {
+                "id": 40,
+                "titulo": "Saúde do Trabalhador",
+                "codigo": "FAMED32503",
+                "teorica": 15,
+                "pratica": 30,
+                "total": 45,
+                "status": "Pendente",
+                "preRequisito": [
+                    29
+                ]
+            },
+            {
+                "id": 41,
+                "titulo": "Seminário Institucional das Licenciaturas (SEILIC)",
+                "codigo": "FAMED32507",
+                "teorica": 15,
+                "pratica": 30,
+                "total": 45,
+                "status": "Pendente",
+                "preRequisito": [
+                    8,
+                    18,
+                    24,
+                    31
+                ]
+            },
+            {
+                "id": 42,
+                "titulo": "Sistematização da Assistência de Enfermagem Médica I",
+                "codigo": "FAMED32506",
+                "teorica": 30,
+                "pratica": 30,
+                "total": 60,
+                "status": "Pendente",
+                "preRequisito": [
+                    29
+                ]
+            }
+        ]
+    },
+    {
+        "titulo": "6° Período",
+        "materias": [
+            {
+                "id": 43,
+                "titulo": "Assistência Integral à Saúde Criança e do Adolescente I",
+                "codigo": "FAMED32601",
+                "teorica": 60,
+                "pratica": 15,
+                "total": 75,
+                "status": "Pendente",
+                "preRequisito": [
+                    29
+                ]
+            },
+            {
+                "id": 44,
+                "titulo": "Assistência Integral à Saúde da Mulher I",
+                "codigo": "FAMED32602",
+                "teorica": 60,
+                "pratica": 15,
+                "total": 75,
+                "status": "Pendente",
+                "preRequisito": [
+                    29
+                ]
+            },
+            {
+                "id": 45,
+                "titulo": "Estágio Supervisionado de Práticas Educativas I",
+                "codigo": "FACED39602",
+                "teorica": 0,
+                "pratica": 165,
+                "total": 165,
+                "status": "Pendente",
+                "preRequisito": [
+                    20,
+                    36
+                ]
+            },
+            {
+                "id": 46,
+                "titulo": "Sistematização de Assistência da Enfermagem Cirúrgica",
+                "codigo": "FAMED32604",
+                "teorica": 30,
+                "pratica": 45,
+                "total": 75,
+                "status": "Pendente",
+                "preRequisito": [
+                    34
+                ]
+            },
+            {
+                "id": 47,
+                "titulo": "Sistematização da Assistência de Enfermagem Médica II",
+                "codigo": "FAMED32603",
+                "teorica": 30,
+                "pratica": 30,
+                "total": 60,
+                "status": "Pendente",
+                "preRequisito": [
+                    42
+                ]
+            }
+        ]
+    },
+    {
+        "titulo": "7° Período",
+        "materias": [
+            {
+                "id": 48,
+                "titulo": "Assistência Integral à Saúde Criança e do Adolescente II",
+                "codigo": "FAMED32701",
+                "teorica": 60,
+                "pratica": 15,
+                "total": 75,
+                "status": "Pendente",
+                "preRequisito": [
+                    43
+                ]
+            },
+            {
+                "id": 49,
+                "titulo": "Assistência Integral à Saúde da Mulher II",
+                "codigo": "FAMED32702",
+                "teorica": 60,
+                "pratica": 15,
+                "total": 75,
+                "status": "Pendente",
+                "preRequisito": [
+                    44
+                ]
+            },
+            {
+                "id": 50,
+                "titulo": "Estágio Supervisionado de Práticas Educativas II",
+                "codigo": "FACED39701",
+                "teorica": 0,
+                "pratica": 120,
+                "total": 120,
+                "status": "Pendente",
+                "preRequisito": [
+                    45
+                ]
+            },
+            {
+                "id": 51,
+                "titulo": "Gestão dos Serviços de Enfermagem I",
+                "codigo": "FAMED32703",
+                "teorica": 105,
+                "pratica": 0,
+                "total": 105,
+                "status": "Pendente",
+                "preRequisito": [
+                    29
+                ]
+            },
+            {
+                "id": 52,
+                "titulo": "Metodologia Científica Aplicada à Enfermagem",
+                "codigo": "FAMED32704",
+                "teorica": 30,
+                "pratica": 0,
+                "total": 30,
+                "status": "Pendente",
+                "preRequisito": [
+                    6,
+                    29
+                ]
+            }
+        ]
+    },
+    {
+        "titulo": "8° Período",
+        "materias": [
+            {
+                "id": 53,
+                "titulo": "Assistência Integral em Urgência e Emergência",
+                "codigo": "FAMED32801",
+                "teorica": 30,
+                "pratica": 30,
+                "total": 60,
+                "status": "Pendente",
+                "preRequisito": [
+                    34
+                ]
+            },
+            {
+                "id": 54,
+                "titulo": "Enfermagem em Saúde Mental",
+                "codigo": "FAMED32803",
+                "teorica": 60,
+                "pratica": 75,
+                "total": 135,
+                "status": "Pendente",
+                "preRequisito": [
+                    7,
+                    29
+                ]
+            },
+            {
+                "id": 55,
+                "titulo": "Estágio Supervisionado de Práticas Educativas III",
+                "codigo": "FACED39801",
+                "teorica": 0,
+                "pratica": 120,
+                "total": 120,
+                "status": "Pendente",
+                "preRequisito": [
+                    50
+                ]
+            },
+            {
+                "id": 56,
+                "titulo": "Gestão dos Serviços de Enfermagem II",
+                "codigo": "FAMED32802",
+                "teorica": 45,
+                "pratica": 0,
+                "total": 45,
+                "status": "Pendente",
+                "preRequisito": [
+                    51
+                ]
+            }
+        ]
+    },
+    {
+        "titulo": "9° Período",
+        "materias": [
+            {
+                "id": 57,
+                "titulo": "Estágio Curricular Supervisionado I",
+                "codigo": "FAMED32901",
+                "teorica": 0,
+                "pratica": 480,
+                "total": 480,
+                "status": "Pendente",
+                "preRequisito": [
+                    28,
+                    29,
+                    46,
+                    47,
+                    48,
+                    49,
+                    53,
+                    54,
+                    56
+                ]
+            },
+            {
+                "id": 58,
+                "titulo": "Trabalho de Conclusão de Curso",
+                "codigo": "FAMED32902",
+                "teorica": 30,
+                "pratica": 0,
+                "total": 30,
+                "status": "Pendente",
+                "preRequisito": [
+                    52
+                ]
+            }
+        ]
+    },
+    {
+        "titulo": "10° Período",
+        "materias": [
+            {
+                "id": 59,
+                "titulo": "Estágio Curricular Supervisionado II",
+                "codigo": "FAMED32001",
+                "teorica": 0,
+                "pratica": 485,
+                "total": 485,
+                "status": "Pendente",
+                "preRequisito": [
+                    57
+                ]
+            },
+            {
+                "id": 60,
+                "titulo": "Redação de Artigo Científico",
+                "codigo": "FAMED32002",
+                "teorica": 0,
+                "pratica": 15,
+                "total": 15,
+                "status": "Pendente",
+                "preRequisito": []
+            }
+        ]
+    }
+]

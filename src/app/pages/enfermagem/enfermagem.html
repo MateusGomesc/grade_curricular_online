@@ -1,0 +1,32 @@
+<main class="d-flex justify-content-center align-items-center bg-2" >
+    <div class="d-flex gap-3" style="padding: 80px; max-width: 1800px;">
+        @for(periodo of periodos; track periodo.titulo){
+            <div>
+                <h5 class="text-center mb-4"> {{periodo.titulo}}</h5>
+                <div class="row row-cols-1 row-cols-md-3 gap-4">
+                    @for(materia of periodo.materias; track materia.codigo){
+                        <div class="col d-flex justify-content-center align-items-center">
+                            <div 
+                                class="h-100 w-100 border border-1 border-dark rounded-3 fg-white"
+                                [class.bg-4]="materia.status === StatusMateria.Pendente"
+                                [class.bg-success]="materia.status === StatusMateria.Cursada"
+                                [class.bg-danger]="materia.status === StatusMateria.Bloqueada"
+                                style="cursor: pointer;"
+                                (click)="handleClickMateria(materia)"
+                            >
+                                <div class="card-body">
+                                    <h5 class="card-title p-3 border-bottom text-center fw-bold" style="font-size: 16px;">{{materia.titulo}}</h5>
+                                    <p class="d-flex justify-content-around p-1 fw-bold">
+                                        <span>{{materia.teorica}}</span>
+                                        <span>{{materia.pratica}}</span>
+                                        <span>{{materia.total}}</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        } 
+    </div>
+</main>
