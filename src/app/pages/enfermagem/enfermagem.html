@@ -1,10 +1,10 @@
 <main class="d-flex justify-content-center align-items-center bg-2" >
     <div class="d-flex gap-3" style="padding: 80px; max-width: 1800px;">
-        @for(periodo of periodos; track periodo.titulo){
+        @for(periodo of periodos; track $index){
             <div>
                 <h5 class="text-center mb-4"> {{periodo.titulo}}</h5>
                 <div class="row row-cols-1 row-cols-md-3 gap-4">
-                    @for(materia of periodo.materias; track materia.codigo){
+                    @for(materia of periodo.materias; track $index){
                         <div class="col d-flex justify-content-center align-items-center">
                             <div 
                                 class="h-100 w-100 border border-1 border-dark rounded-3 fg-white"
