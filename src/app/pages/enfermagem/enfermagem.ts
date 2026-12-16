@@ -3,11 +3,11 @@ import { ChangeDetectorRef, Component, OnInit } from '@angular/core';
 import Periodo from '../../models/periodo';
 import Materia from '../../models/materia';
 import StatusMateria from '../../models/statusMateria';
-import { NgClass } from '@angular/common';
+import { DecimalPipe } from '@angular/common';
 
 @Component({
   selector: 'app-enfermagem',
-  imports: [NgClass],
+  imports: [DecimalPipe],
   templateUrl: './enfermagem.html',
   styleUrl: './enfermagem.scss',
 })
@@ -159,5 +159,20 @@ export class Enfermagem implements OnInit {
       default:
         return 'bg-4';
     }
+  }
+
+  getTotalHorasCurso(): number{
+    const todasMaterias = this.periodos.flatMap((p) => p.materias ?? [])
+    return todasMaterias.reduce((total, materia) => total + materia.total, 0)
+  }
+
+  getTotalHorasCursadas(): number{
+    const todasMaterias = this.periodos.flatMap((p) => p.materias ?? [])
+    return todasMaterias.reduce((total, materia) => {
+      if(materia.status === StatusMateria.Cursada){
+        return total + materia.total
+      }
+      return total
+    }, 0)
   }
 }

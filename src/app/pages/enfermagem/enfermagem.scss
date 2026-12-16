@@ -1,0 +1,85 @@
+.grade {
+  min-height: 100vh;
+  background: #0b0c0e;
+  color: #fff;
+  font-family: 'Poppins', system-ui, sans-serif;
+}
+.topo {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .75rem;
+  padding: 1rem 2rem;
+  background: #0b0c0e;
+  border-bottom: 1px solid #2b2f33;
+
+  h1 { margin: 0; font-size: 1.15rem; font-weight: 600; }
+  small { display: block; font-size: .85rem; font-weight: 400; color: #a0a6ac; }
+}
+.progresso { width: min(100%, 380px); font-size: .9rem; }
+.progress { height: 6px; background: #2b2f33; }
+.progress-bar { background: #00b25a; }
+.legenda {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+  padding: 1rem 2rem 0;
+  font-size: .8rem;
+  color: #a0a6ac;
+}
+.ponto { display: inline-block; width: 10px; height: 10px; margin-right: 6px; }
+.periodos {
+  display: flex;
+  align-items: flex-start;
+  gap: .5rem;
+  overflow-x: auto;
+  padding: 1rem 2rem 2rem;
+}
+.periodo {
+  flex: 1 0 150px;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+
+  h2 {
+    margin: 0;
+    padding: .6rem;
+    text-align: center;
+    font-size: .9rem;
+    font-weight: 600;
+    border: 1px solid #2b2f33;
+    border-radius: 4px;
+  }
+}
+.materia {
+  width: 100%;
+  padding: 0;
+  color: #fff;
+  border: 0;
+  border-radius: 4px;
+
+  &:hover { filter: brightness(1.1); }
+  &:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+}
+.nome {
+  display: block;
+  padding: .6rem .5rem;
+  font-size: .85rem;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(0, 0, 0, .15);
+}
+.horas { display: flex; justify-content: space-around; padding: .4rem 0; font-size: .8rem; }
+.cursada { background: #00b25a; }
+.pendente { background: #454c52; }
+.bloqueada { background: #e62643; }
+
+@media (max-width: 767.98px) {
+  .topo, .legenda, .periodos { padding-left: 1rem; padding-right: 1rem; }
+  .progresso { width: 100%; }
+  .periodos { flex-direction: column; align-items: stretch; gap: 1.5rem; }
+  .periodo { flex: none; }
+}

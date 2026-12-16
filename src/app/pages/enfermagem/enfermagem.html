@@ -1,32 +1,49 @@
-<main class="d-flex justify-content-center align-items-center bg-2" >
-    <div class="d-flex gap-3" style="padding: 80px; max-width: 1800px;">
-        @for(periodo of periodos; track $index){
-            <div>
-                <h5 class="text-center mb-4"> {{periodo.titulo}}</h5>
-                <div class="row row-cols-1 row-cols-md-3 gap-4">
-                    @for(materia of periodo.materias; track $index){
-                        <div class="col d-flex justify-content-center align-items-center">
-                            <div 
-                                class="h-100 w-100 border border-1 border-dark rounded-3 fg-white"
-                                [class.bg-4]="materia.status === StatusMateria.Pendente"
-                                [class.bg-success]="materia.status === StatusMateria.Cursada"
-                                [class.bg-danger]="materia.status === StatusMateria.Bloqueada"
-                                style="cursor: pointer;"
-                                (click)="handleClickMateria(materia)"
-                            >
-                                <div class="card-body">
-                                    <h5 class="card-title p-3 border-bottom text-center fw-bold" style="font-size: 16px;">{{materia.titulo}}</h5>
-                                    <p class="d-flex justify-content-around p-1 fw-bold">
-                                        <span>{{materia.teorica}}</span>
-                                        <span>{{materia.pratica}}</span>
-                                        <span>{{materia.total}}</span>
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                    }
-                </div>
-            </div>
-        } 
+<main class="grade" data-bs-theme="dark">
+  <header class="topo">
+    <h1>Enfermagem <small>Bacharelado e Licenciatura</small></h1>
+
+    <div class="progresso">
+      <div class="d-flex justify-content-between align-items-baseline mb-2">
+        <span>{{getTotalHorasCursadas()}} de {{getTotalHorasCurso()}} horas</span>
+        <strong>{{getTotalHorasCursadas() / getTotalHorasCurso() * 100 | number:'1.1-1'}}%</strong>
+      </div>
+      <div class="progress" role="progressbar" aria-label="Horas cursadas"
+           [attr.aria-valuenow]="getTotalHorasCursadas()" aria-valuemin="0"
+           [attr.aria-valuemax]="getTotalHorasCurso()">
+        <div class="progress-bar" [style.width.%]="getTotalHorasCursadas() / getTotalHorasCurso() * 100"></div>
+      </div>
     </div>
+  </header>
+
+  <div class="legenda">
+    <span><i class="ponto cursada"></i>Cursada</span>
+    <span><i class="ponto pendente"></i>Pendente</span>
+    <span><i class="ponto bloqueada"></i>Bloqueada</span>
+    <span class="ms-md-auto">Números: horas teóricas, práticas e total</span>
+  </div>
+
+  <div class="periodos">
+    @for (periodo of periodos; track $index) {
+      <section class="periodo">
+        <h2>{{periodo.titulo}}</h2>
+
+        @for (materia of periodo.materias; track $index) {
+          <button type="button" class="materia"
+                  [class.pendente]="materia.status === StatusMateria.Pendente"
+                  [class.cursada]="materia.status === StatusMateria.Cursada"
+                  [class.bloqueada]="materia.status === StatusMateria.Bloqueada"
+                  (click)="handleClickMateria(materia)">
+            <span class="nome">
+              {{materia.titulo}}
+            </span>
+            <span class="horas">
+              <span title="Teórica">{{materia.teorica}}</span>
+              <span title="Prática">{{materia.pratica}}</span>
+              <span title="Total">{{materia.total}}</span>
+            </span>
+          </button>
+        }
+      </section>
+    }
+  </div>
 </main>
