@@ -13,6 +13,8 @@ import { NgClass } from '@angular/common';
 })
 export class Enfermagem implements OnInit {
   private url = '/enfermagem.json';
+  private readonly storageKey = 'enfermagem_materias_cursadas_ids';
+
   periodos: Periodo[] = [];
   StatusMateria = StatusMateria;
 
@@ -32,6 +34,7 @@ export class Enfermagem implements OnInit {
             }));
 
         this.periodos = lista;
+        this.aplicarProgressoSalvo();
         this.atualizarStatusBloqueio();
         this.cdr.markForCheck();
       },
@@ -39,6 +42,52 @@ export class Enfermagem implements OnInit {
         console.error('Erro ao carregar os períodos:', error);
       },
     });
+  }
+
+  private obterIdsCursadosSalvos(): Set<number> {
+    try {
+      const raw = localStorage.getItem(this.storageKey);
+      if (!raw) {
+        return new Set<number>();
+      }
+      const parsed: unknown = JSON.parse(raw);
+      if (!Array.isArray(parsed)) {
+        return new Set<number>();
+      }
+      return new Set<number>(
+        parsed.map((id) => Number(id)).filter((id) => !Number.isNaN(id))
+      );
+    } catch (error) {
+      console.error('Erro ao ler progresso do localStorage:', error);
+      return new Set<number>();
+    }
+  }
+
+  private aplicarProgressoSalvo(): void {
+    const idsCursados = this.obterIdsCursadosSalvos();
+    if (idsCursados.size === 0) {
+      return;
+    }
+
+    const todasMaterias = this.periodos.flatMap((p) => p.materias ?? []);
+    for (const materia of todasMaterias) {
+      if (idsCursados.has(Number(materia.id))) {
+        materia.status = StatusMateria.Cursada;
+      }
+    }
+  }
+
+  private salvarProgresso(): void {
+    try {
+      const todasMaterias = this.periodos.flatMap((p) => p.materias ?? []);
+      const idsCursados = todasMaterias
+        .filter((m) => m.status === StatusMateria.Cursada)
+        .map((m) => Number(m.id));
+
+      localStorage.setItem(this.storageKey, JSON.stringify(idsCursados));
+    } catch (error) {
+      console.error('Erro ao salvar progresso no localStorage:', error);
+    }
   }
 
   private atualizarStatusBloqueio(): void {
@@ -84,6 +133,17 @@ export class Enfermagem implements OnInit {
         ? StatusMateria.Cursada
         : StatusMateria.Pendente;
 
+    this.atualizarStatusBloqueio();
+    this.salvarProgresso();
+    this.cdr.markForCheck();
+  }
+
+  resetarProgresso(): void {
+    localStorage.removeItem(this.storageKey);
+    const todasMaterias = this.periodos.flatMap((p) => p.materias ?? []);
+    for (const materia of todasMaterias) {
+      materia.status = StatusMateria.Pendente;
+    }
     this.atualizarStatusBloqueio();
     this.cdr.markForCheck();
   }
