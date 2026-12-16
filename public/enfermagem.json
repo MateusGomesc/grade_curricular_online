@@ -221,8 +221,6 @@
                 "total": 60,
                 "status": "Pendente",
                 "preRequisito": [
-                    12,
-                    14
                 ]
             },
             {
@@ -245,8 +243,7 @@
                 "total": 45,
                 "status": "Pendente",
                 "preRequisito": [
-                    12,
-                    14
+
                 ]
             },
             {
