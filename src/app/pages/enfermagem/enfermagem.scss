@@ -83,3 +83,22 @@
   .periodos { flex-direction: column; align-items: stretch; gap: 1.5rem; }
   .periodo { flex: none; }
 }
+
+/* Computador: os períodos se ajustam à largura da tela */
+@media (min-width: 768px) {
+  .grade { width: 100%; min-width: 0; }
+  .periodos {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    overflow-x: visible;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .periodo { min-width: 0; }
+  .materia { min-width: 0; }
+  .nome { overflow-wrap: anywhere; hyphens: auto; font-size: .75rem; padding: .5rem .25rem; }
+  .horas { font-size: .72rem; }
+}
+@media (min-width: 1200px) {
+  .periodos { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+}
